@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ねこメモ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="moon"></div>
+    <div class="star s1"></div>
+    <div class="star s2"></div>
+    <div class="star s3"></div>
+    <div class="star s4"></div>
+    <div class="star s5"></div>
+  </div>
+
+  <main class="wrap">
+    <header>
+      <h1>ねこメモ</h1>
+      <p class="sub">思いついたことを、ここに書いてみて。</p>
+    </header>
+
+    <label class="sr-only" for="memo">メモ</label>
+    <textarea id="memo" placeholder="今日あったこと、なんでも…"></textarea>
+
+    <div class="bar">
+      <span id="count">0 文字</span>
+      <button id="clear" type="button">消す</button>
+    </div>
+
+    <div class="cat" aria-hidden="true">
+      <div class="cat-body"></div>
+      <div class="cat-head">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+      </div>
+      <div class="tail"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
